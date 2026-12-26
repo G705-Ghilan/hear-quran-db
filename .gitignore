@@ -1,1 +1,5 @@
 .DS_Store
+
+# The books are in the GitHub releases, see "url" in books.json
+/tafsirs/
+/translations/
