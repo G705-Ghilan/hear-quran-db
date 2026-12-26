@@ -722,18 +722,6 @@
       "extracted": false,
       "licence": "QuranEnc terms"
     },
-    "tafsir-ibn-kathir-arabic": {
-      "type": "tafsir",
-      "format": "sqlite",
-      "file_type": "sqlite",
-      "file_id": 31,
-      "md5": "9681c2c827186e04e5b8087cd59eb5d7",
-      "byte_size": 5767414,
-      "updated_at": "2025-05-26T19:35:31Z",
-      "local_path": "tafsirs/ar/ibn-kathir.db.zip",
-      "extracted": false,
-      "licence": "Public domain"
-    },
     "tafsir-jalalayn-arabic": {
       "type": "tafsir",
       "format": "sqlite",

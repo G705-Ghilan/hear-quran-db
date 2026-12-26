@@ -30,20 +30,6 @@
   {
     "type": "tafsir",
     "language": "ar",
-    "id": "ibn-kathir",
-    "name": "Tafsir Ibn Kathir (Arabic)",
-    "file": "tafsirs/ar/ibn-kathir.db.zip",
-    "size": 5767414,
-    "md5": "9681c2c827186e04e5b8087cd59eb5d7",
-    "updated": "2025-05-26T19:35:31Z",
-    "credit": "Tafsir Ibn Kathir by Ibn Kathir",
-    "license": "Public domain",
-    "licenseUrl": null,
-    "source": "https://qul.tarteel.ai/resources/tafsir/tafsir-ibn-kathir-arabic"
-  },
-  {
-    "type": "tafsir",
-    "language": "ar",
     "id": "jalalayn",
     "name": "Tafsir Jalalayn (Arabic)",
     "file": "tafsirs/ar/jalalayn.db.zip",
